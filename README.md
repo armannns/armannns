@@ -15,6 +15,7 @@ money-mule recruitment.
 - Kazakh and Russian, WCAG 2.1 AA, admin panel with role-based access, Excel and PDF reports.
 - Stack: Next.js 15, React 19, TypeScript, PostgreSQL, Prisma, next-intl, Tailwind CSS, Docker, nginx.
 
+Screens on Behance: [Saqshy — Educational Platform for AFM of Kazakhstan](https://www.behance.net/gallery/259215483/Saqshy-Educational-Platform-for-AFM-of-Kazakhstan).
 The source code is private.
 
 ## Event design
