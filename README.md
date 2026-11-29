@@ -37,11 +37,9 @@ Saqshy:
   [informburo.kz](https://informburo.kz/special/v-turkestane-nagrazdeny-pobediteli-proekta-saqsy)
 
 Conference «Қазақстан халқына», 1–2 October 2026 —
-[video, TURKISTAN TV](https://www.instagram.com/reel/DeCAno7OZbg/) ·
 [AdiletTV](https://adilettv.kz/t-rkistanda-aza-stan-hal-yna-2026-v-ltty-ajyrymdyly-konferencijasy-tti/)
 
 Exhibition «Түркістанды тану», 19 November 2026 —
-[video, TURKISTAN TV](https://www.instagram.com/reel/Df7OU1dPvxm/) ·
 [Turkestan regional akimat](https://www.gov.kz/org/ontustik/press/news/details/1333097?lang=kk)
 
 ## Tools
