@@ -26,6 +26,24 @@ Identity, stage and LED screen graphics, posters and social media posts. Cases o
 - [Conference «Қазақстан халқына»](https://www.behance.net/gallery/258539347/Conference-Identity-azastan-halyna)
 - [Art exhibition «Түркістанды тану»](https://www.behance.net/gallery/258539405/Art-Exhibition-trkstandy-tanu-Poster-Design)
 
+## In the press and on video
+
+Saqshy:
+
+- Launch of the game — [video, Uaqyt TV](https://www.instagram.com/reel/DdYVtAauAM1/)
+- Final event, 17 November 2026 — [video, AFM of Kazakhstan](https://www.instagram.com/reel/Df4QSglxBnt/) ·
+  [Turkestan regional akimat](https://www.gov.kz/org/ontustik/press/news/details/1331507?lang=kk) ·
+  [zakon.kz](https://www.zakon.kz/sobytiia/6538976-v-turkestane-nagradili-pobediteley-proekta-sashy.html) ·
+  [informburo.kz](https://informburo.kz/special/v-turkestane-nagrazdeny-pobediteli-proekta-saqsy)
+
+Conference «Қазақстан халқына», 1–2 October 2026 —
+[video, TURKISTAN TV](https://www.instagram.com/reel/DeCAno7OZbg/) ·
+[AdiletTV](https://adilettv.kz/t-rkistanda-aza-stan-hal-yna-2026-v-ltty-ajyrymdyly-konferencijasy-tti/)
+
+Exhibition «Түркістанды тану», 19 November 2026 —
+[video, TURKISTAN TV](https://www.instagram.com/reel/Df7OU1dPvxm/) ·
+[Turkestan regional akimat](https://www.gov.kz/org/ontustik/press/news/details/1333097?lang=kk)
+
 ## Tools
 
 TypeScript · React · Next.js · Tailwind CSS · Node.js · Prisma · PostgreSQL · nginx · Git · Figma · CorelDRAW
